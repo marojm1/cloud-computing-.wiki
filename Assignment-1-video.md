@@ -88,4 +88,7 @@ an abrupt stop equivalent to pulling power).
 
 ---
 
+ALTER USER 'webuser'@'10.118.24.28' IDENTIFIED WITH mysql_native_password BY 'webpass';
+FLUSH PRIVILEGES;
+
 

@@ -28,7 +28,7 @@ Narrate: what xl info/xl list prove, and what makes this different from a normal
  sudo xl list 
 
 ```bash
-# Guest-provisioning script (Part C) — replace with your actual script name/path
+# Guest-provisioning script (Part C) 
 sudo /usr/local/sbin/auto-provision-guest.sh joanna 
 
 

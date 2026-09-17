@@ -143,3 +143,13 @@ docker-compose.yml
 
 Copy the complete lab9 application directory to the Swarm manager. The directory should
 contain the application files, deployments/, and docker-compose.yml
+On the manager, verify the files:
+
+<img width="657" height="178" alt="image" src="https://github.com/user-attachments/assets/06b7ad5e-6b4f-435f-a3c0-3b76efaa5f96" />
+
+## Task 17: Build the application images on the manager
+
+Build both images from the lab9 directory
+<img width="1064" height="250" alt="image" src="https://github.com/user-attachments/assets/b53808f6-5208-4f9d-bb93-ff6bc9f9fc98" />
+
+

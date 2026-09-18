@@ -43,5 +43,33 @@ execute	ping	8.8.8.8:
 login into Ubuntu VM : 
 <img width="630" height="632" alt="image" src="https://github.com/user-attachments/assets/2049a3e0-ff26-4458-a9e5-754db6a0fc88" />
 
-
 <img width="761" height="830" alt="image" src="https://github.com/user-attachments/assets/90a7a618-f139-452e-97b3-22b9b77ab114" />
+
+# Task 4:  Enable and Verify Logging
+<img width="788" height="776" alt="image" src="https://github.com/user-attachments/assets/a77d591f-675a-437f-ab27-aec4103d6159" />
+
+
+# Task 5:  Perform Connectivity Tests and Document Results
+pings 
+
+
+
+failed sudo apt update : 
+<img width="613" height="697" alt="image" src="https://github.com/user-attachments/assets/171be1c0-a773-40bf-8c43-cc60ad20478e" />
+<img width="1073" height="610" alt="image" src="https://github.com/user-attachments/assets/a84cd014-29ab-4425-bb95-da72067dab38" />
+<img width="611" height="243" alt="image" src="https://github.com/user-attachments/assets/69392a18-c166-4870-abb2-81b62ebb6fe7" />
+
+
+task 6  : Outbound Access
+<img width="643" height="372" alt="image" src="https://github.com/user-attachments/assets/9bfe2a04-f83e-462d-8cf7-936a9c8ec872" />
+
+<img width="617" height="378" alt="image" src="https://github.com/user-attachments/assets/c5c16747-bcc0-4891-8879-e90c33bb3561" />
+
+<img width="603" height="273" alt="image" src="https://github.com/user-attachments/assets/23956de8-e1bf-4994-9c73-ea9f515c3892" />
+<img width="606" height="678" alt="image" src="https://github.com/user-attachments/assets/5cb137b6-73e6-432c-b1c5-4f2c1ebfe5a7" />
+
+wget www.facebook.com
+<img width="610" height="658" alt="image" src="https://github.com/user-attachments/assets/ce812d86-1357-4a0c-a267-15e229a910c4" />
+
+
+

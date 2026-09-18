@@ -60,7 +60,7 @@ failed sudo apt update :
 <img width="611" height="243" alt="image" src="https://github.com/user-attachments/assets/69392a18-c166-4870-abb2-81b62ebb6fe7" />
 
 
-task 6  : Outbound Access
+# task 6  : Create Outbound Rule for Internet Access
 <img width="643" height="372" alt="image" src="https://github.com/user-attachments/assets/9bfe2a04-f83e-462d-8cf7-936a9c8ec872" />
 
 <img width="617" height="378" alt="image" src="https://github.com/user-attachments/assets/c5c16747-bcc0-4891-8879-e90c33bb3561" />
@@ -72,4 +72,32 @@ wget www.facebook.com
 <img width="610" height="658" alt="image" src="https://github.com/user-attachments/assets/ce812d86-1357-4a0c-a267-15e229a910c4" />
 
 
+# Task 7 :Install Apache Web Serve
+
+<img width="622" height="331" alt="image" src="https://github.com/user-attachments/assets/d5061c17-c506-446e-a99c-a68447425e8a" />
+
+<img width="620" height="476" alt="image" src="https://github.com/user-attachments/assets/4596612a-b1be-456e-bae9-03f216cb1826" />
+
+
+# Task 8 : Test HTTP Connection to FortiGate Public IP
+<img width="851" height="887" alt="image" src="https://github.com/user-attachments/assets/96da6171-bfb3-4c92-b243-7ad31f461b81" />
+
+
+Task 9: Configure FortiGate Virtual IP for Web Server Access
+
+new vip
+<img width="773" height="667" alt="image" src="https://github.com/user-attachments/assets/362c8cec-935d-492d-aaa1-116382cd7690" />
+
+inbound policy 
+<img width="787" height="755" alt="image" src="https://github.com/user-attachments/assets/e675ae41-9165-4ac6-9e98-1aea64f83b61" />
+
+http connection showing default apache page 
+<img width="735" height="980" alt="image" src="https://github.com/user-attachments/assets/0df62579-24df-4de7-982b-a8dec9e5d2d4" />
+
+
+# Task 10:Test Web Access Filtering
+
+
+
+ 
 

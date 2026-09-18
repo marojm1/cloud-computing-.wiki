@@ -225,6 +225,27 @@ The lab's Task 24 checkpoint (loading http://<node-ip>:8000 in a browser) was bl
 
 <img width="932" height="820" alt="image" src="https://github.com/user-attachments/assets/4f623bff-a642-42a1-9890-c44e2f95c26e" />
 
+# Part 9– Clean Up
+## Task 25: Tear down the stack and leave the swarm
+
+On the manager:
+<img width="905" height="210" alt="image" src="https://github.com/user-attachments/assets/90e490ce-b3ae-4a90-b838-59f1db55e610" /> 
+ 
+on worker 1 : 
+<img width="412" height="32" alt="image" src="https://github.com/user-attachments/assets/07f8b11b-7e26-43cb-915d-0e4229bf49a8" />
+
+On worker 2: 
+<img width="462" height="60" alt="image" src="https://github.com/user-attachments/assets/054ac375-58be-4342-b924-394cf7a2e40a" />
+
+on manager after worker 1 and worker 2: 
+<img width="510" height="43" alt="image" src="https://github.com/user-attachments/assets/ab050eb9-4199-4af5-8fa2-766a819cb5b8" />
+
+
+## Task 26: Destroy every AWS resource
+
+<img width="945" height="376" alt="image" src="https://github.com/user-attachments/assets/a1208283-304c-443b-8575-5cca0b3494ef" />
+
+<img width="751" height="443" alt="image" src="https://github.com/user-attachments/assets/6d769c4e-3032-482b-aaff-e8775348f523" />
 
 
 

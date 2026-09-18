@@ -38,3 +38,10 @@ fortigate-port2-ip:
 
 execute	ping	8.8.8.8:
 <img width="615" height="305" alt="image" src="https://github.com/user-attachments/assets/5d1102ba-69f6-4f0b-b059-d0280eb27576" />
+
+
+login into Ubuntu VM : 
+<img width="630" height="632" alt="image" src="https://github.com/user-attachments/assets/2049a3e0-ff26-4458-a9e5-754db6a0fc88" />
+
+
+<img width="761" height="830" alt="image" src="https://github.com/user-attachments/assets/90a7a618-f139-452e-97b3-22b9b77ab114" />

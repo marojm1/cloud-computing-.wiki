@@ -25,10 +25,40 @@ Creating main.tf
 ## Task 3: Apply and connect
 
 
+terraform init 
+<img width="907" height="208" alt="image" src="https://github.com/user-attachments/assets/80192ca3-f5f6-43a6-9507-5d18dc3c32db" />
+
+terraform apply 
+<img width="937" height="432" alt="image" src="https://github.com/user-attachments/assets/097fcb55-7117-4e12-a528-4534111619a6" />
+<img width="923" height="377" alt="image" src="https://github.com/user-attachments/assets/c39f9bf4-ab61-4895-8955-341cc8150981" />
+
+ssh -i k8s-key ubuntu@100.63.205.195
+<img width="945" height="348" alt="image" src="https://github.com/user-attachments/assets/95dd7b13-2129-4dd9-98a1-79601a29f034" />
+
+# Part 2- Install Docker and MicroK8s
+
+## Task 4 : Install Docker
+<img width="730" height="240" alt="image" src="https://github.com/user-attachments/assets/b30a1e88-1853-455b-915f-70593909de68" />
 
 
+##Task 5 : Install MicroK8s
+
+<img width="792" height="53" alt="image" src="https://github.com/user-attachments/assets/f434b32e-75e3-4f62-8047-8a582a5d8a9e" />
+
+<img width="928" height="402" alt="image" src="https://github.com/user-attachments/assets/1218ee11-1038-4bd0-86d4-5728f4771e08" />
+
+Creating an alias for `microk8s kubectl` as kubectl
+
+<img width="893" height="83" alt="image" src="https://github.com/user-attachments/assets/0ac20be5-87b3-498d-a8ae-2d6eced9a766" />
 
 
+# Part 3 _ Deploy a Bare Pod
+
+## Task 6: Write a pod manifest
+<img width="920" height="468" alt="image" src="https://github.com/user-attachments/assets/23186b65-ee6e-4a4d-9982-2493415807ee" />
+
+
+## Task 7: Deploy it 
 
 
 

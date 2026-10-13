@@ -60,15 +60,62 @@ Creating an alias for `microk8s kubectl` as kubectl
 
 ## Task 7: Deploy it 
 
+<img width="838" height="142" alt="image" src="https://github.com/user-attachments/assets/c84f0207-1d3d-47ba-9963-16b20c0bebf3" />
+
+## Task 8: Inspect and log it 
+<img width="927" height="333" alt="image" src="https://github.com/user-attachments/assets/e3e25fef-19f9-45a0-9eb4-a1b58baafd15" />
+
+<img width="923" height="352" alt="image" src="https://github.com/user-attachments/assets/d3da2bdf-079e-4272-b86c-7bb8be8c2f44" />
+
+
+<img width="905" height="245" alt="image" src="https://github.com/user-attachments/assets/4f9cc935-a2da-45b5-bda3-bef5095ce563" />
+
+
+## Task 9: Remove the pod
+<img width="937" height="180" alt="image" src="https://github.com/user-attachments/assets/0efa7b3d-c511-4444-89a8-7aa21a4532cf" />
+
+
+# Part 4 _ Deploy a Custom Flask App as a Managed Deployment 
+
+## Task 10 : Write the Flask application 
+
+<img width="623" height="78" alt="image" src="https://github.com/user-attachments/assets/50aef70d-1329-42f2-b6d7-26b0686f97c1" />
+
+app.py 
+<img width="662" height="367" alt="image" src="https://github.com/user-attachments/assets/103b752d-97fa-46c8-b1f7-0339f96a55e7" />
+
+requirements.txt 
+<img width="777" height="107" alt="image" src="https://github.com/user-attachments/assets/74852007-8969-476c-8686-4e0e208d10c5" />
 
 
 
+## Task 11: Write the Dockerfile and build the image
+creating dockerfile 
+
+<img width="840" height="247" alt="image" src="https://github.com/user-attachments/assets/98f0364f-1ed3-4e41-83a0-2368f5e065a6" />
+
+building dockerfile 
+
+<img width="930" height="165" alt="image" src="https://github.com/user-attachments/assets/de3c5812-c346-4293-a7a3-a076f95feb79" />
+
+verifying 
+<img width="902" height="45" alt="image" src="https://github.com/user-attachments/assets/f07be3a2-3531-43f8-a9bb-467a6afbebb3" />
 
 
+## Task 12:  Give MicroK8s access to your image, via its built-in registry
+
+<img width="932" height="212" alt="image" src="https://github.com/user-attachments/assets/4dfdf2b1-a737-4449-949b-0cebbcf49d29" />
+
+<img width="938" height="445" alt="image" src="https://github.com/user-attachments/assets/5d87b1e8-d619-4917-abb8-34a9a6ef513c" />
 
 
+## Task 13: Write the Deployment manifest 
+<img width="961" height="400" alt="image" src="https://github.com/user-attachments/assets/51fd1750-0dba-49c0-8bb9-35aa0eebae23" />
 
+<img width="938" height="387" alt="image" src="https://github.com/user-attachments/assets/7ebfd784-d91e-4323-a358-1608c7ad3713" />
 
+## Task 14: Write the Service manifest 
+service.yml
 
 
 
@@ -106,4 +153,3 @@ Creating an alias for `microk8s kubectl` as kubectl
 
 Clean up 
 
-Change instance type back to t3.micro 

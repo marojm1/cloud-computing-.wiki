@@ -120,11 +120,29 @@ service.yml
 <img width="935" height="400" alt="image" src="https://github.com/user-attachments/assets/72e97e9b-f9b4-4df0-889c-97443a82b879" />
 
 
-## Task 15 : 
+## Task 15 : Apply both manifests and verify
 <img width="852" height="50" alt="image" src="https://github.com/user-attachments/assets/0b99311b-4eb8-4135-99dc-abcdf34dfae2" />
 
 <img width="930" height="272" alt="image" src="https://github.com/user-attachments/assets/0d730df7-4dd7-41c1-8ee8-4d3aaa31acd2" />
 
+## Task 16: Access the app from outside
+   used my mobile phone 
+
+<img width="1080" height="2340" alt="shared image" src="https://github.com/user-attachments/assets/b49cc448-1584-49b0-9d55-410f62aa37f7" />
+
+## Task 17: Scale the deployment
+
+<img width="950" height="275" alt="image" src="https://github.com/user-attachments/assets/699fd499-4e10-460d-ba2a-6b6373833728" />
+
+# Part 5- Clean up 
+
+## Task 18: Remove the Kubernetes resources
+
+<img width="935" height="351" alt="image" src="https://github.com/user-attachments/assets/bdbc2eaf-70e8-4aab-a52d-83e92dcc93de" />
+
+
+## Task 19:  Destroy the AWS node
+<img width="922" height="408" alt="image" src="https://github.com/user-attachments/assets/0f554bb8-1a0e-4988-814c-f9af7ed81974" />
 
 
 

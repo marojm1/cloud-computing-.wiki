@@ -142,42 +142,9 @@ service.yml
 
 
 ## Task 19:  Destroy the AWS node
+
 <img width="922" height="408" alt="image" src="https://github.com/user-attachments/assets/0f554bb8-1a0e-4988-814c-f9af7ed81974" />
 
+<img width="927" height="468" alt="image" src="https://github.com/user-attachments/assets/4de19d8a-b61a-4849-b6b5-c97d98fb6534" />
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Clean up 
 
